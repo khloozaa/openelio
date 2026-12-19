@@ -1,0 +1,5 @@
+target/
+cavity_case/
+external_case/
+example_sphere.stl
+*.vtk
